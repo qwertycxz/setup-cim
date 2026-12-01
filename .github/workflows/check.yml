@@ -5,7 +5,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
       - if: ${{ runner.arch == 'x64' && runner.os == 'Linux' }}
-        uses: pipeline-components/yamllint@fa52ebab63b68207faa68879d2231a653c79e4de
+        uses: pipeline-components/yamllint@cb8f2fbea0ed43285004339c38e4a6715e6294c8
       - uses: ./
       - run: cim -V
       - uses: ./
